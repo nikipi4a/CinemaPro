@@ -1,0 +1,65 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\CinemaBookingSystem\\Cinema.Api\\wwwroot\\uploads\\posters\\7967e47a-56eb-4a41-8b88-38e92145abeb.PNG",
+      "PackagePath": "staticwebassets\\uploads\\posters\\7967e47a-56eb-4a41-8b88-38e92145abeb.PNG"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\CinemaBookingSystem\\Cinema.Api\\wwwroot\\uploads\\posters\\batman.jpg",
+      "PackagePath": "staticwebassets\\uploads\\posters\\batman.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\CinemaBookingSystem\\Cinema.Api\\wwwroot\\uploads\\posters\\dune.jpg",
+      "PackagePath": "staticwebassets\\uploads\\posters\\dune.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\CinemaBookingSystem\\Cinema.Api\\wwwroot\\uploads\\posters\\gladiaor.jpg",
+      "PackagePath": "staticwebassets\\uploads\\posters\\gladiaor.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\CinemaBookingSystem\\Cinema.Api\\wwwroot\\uploads\\posters\\inception.jpg",
+      "PackagePath": "staticwebassets\\uploads\\posters\\inception.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\CinemaBookingSystem\\Cinema.Api\\wwwroot\\uploads\\posters\\interstellar.jpg",
+      "PackagePath": "staticwebassets\\uploads\\posters\\interstellar.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\CinemaBookingSystem\\Cinema.Api\\wwwroot\\uploads\\posters\\joker.jpg",
+      "PackagePath": "staticwebassets\\uploads\\posters\\joker.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\CinemaBookingSystem\\Cinema.Api\\wwwroot\\uploads\\posters\\oppenheimer.jpg",
+      "PackagePath": "staticwebassets\\uploads\\posters\\oppenheimer.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\CinemaBookingSystem\\Cinema.Api\\wwwroot\\uploads\\posters\\poorthings.jpg",
+      "PackagePath": "staticwebassets\\uploads\\posters\\poorthings.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\CinemaBookingSystem\\Cinema.Api\\wwwroot\\uploads\\posters\\spiderman.jpg",
+      "PackagePath": "staticwebassets\\uploads\\posters\\spiderman.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ACER\\Desktop\\CinemaBookingSystem\\Cinema.Api\\wwwroot\\uploads\\posters\\thegodfather.jpg",
+      "PackagePath": "staticwebassets\\uploads\\posters\\thegodfather.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Cinema.Api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Cinema.Api.props",
+      "PackagePath": "build\\Cinema.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Cinema.Api.props",
+      "PackagePath": "buildMultiTargeting\\Cinema.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Cinema.Api.props",
+      "PackagePath": "buildTransitive\\Cinema.Api.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
